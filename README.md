@@ -18,13 +18,6 @@
   - [Adversarial Attacks and Robustness](#adversarial-attacks-and-robustness)
   - [Model and Hardware Security](#model-and-hardware-security)
   - [Privacy-Preserving Learning and Inference](#privacy-preserving-learning-and-inference)
-- [Open Challenges and Future Directions](#open-challenges-and-future-directions)
-  - [Spike Representation and Multimodal Sensing](#spike-representation-and-multimodal-sensing)
-  - [Sensing–Computing Co-Design](#sensingcomputing-co-design)
-  - [Cross-Platform SNN Deployment](#cross-platform-snn-deployment)
-  - [Lifelong Learning and Adaptation of SNNs](#lifelong-learning-and-adaptation-of-snns)
-  - [Trustworthiness of SNN-Based Edge Systems](#trustworthiness-of-snn-based-edge-systems)
-  - [End-to-End Benchmarking of SNN-Based Edge Systems](#end-to-end-benchmarking-of-snn-based-edge-systems)
 
 ## Spiking Neural Networks for Sensing Applications
 
@@ -456,37 +449,3 @@
 - SpyKing—Privacy-preserving framework for Spiking Neural Networks [\[paper\]](https://doi.org/10.3389/fnins.2025.1551143)
 - PrivSpike: A Privacy-Preserving Inference Framework for Deep Spiking Neural Networks Using Homomorphic Encryption [\[paper\]](https://doi.org/10.1007/978-3-032-32575-4_7)
 
-## Open Challenges and Future Directions
-
-### Spike Representation and Multimodal Sensing
-
-- Event-Based Vision: A Survey [\[paper\]](https://doi.org/10.1109/tpami.2020.3008413)
-- Multisensory Neuromorphic Devices: From Physics to Integration [\[paper\]](https://doi.org/10.1007/s40820-025-01940-9)
-
-### Sensing–Computing Co-Design
-
-- Are SNNs Truly Energy-efficient? — A Hardware Perspective [\[paper\]](https://doi.org/10.1109/icassp48485.2024.10448269)
-- SpikeSim: An End-to-End Compute-in-Memory Hardware Evaluation Tool for Benchmarking Spiking Neural Networks [\[paper\]](https://doi.org/10.1109/tcad.2023.3274918)
-- Spike-based dynamic computing with asynchronous sensing-computing neuromorphic chip [\[paper\]](https://doi.org/10.1038/s41467-024-47811-6)
-
-### Cross-Platform SNN Deployment
-
-- Neuromorphic intermediate representation: A unified instruction set for interoperable brain-inspired computing [\[paper\]](https://doi.org/10.1038/s41467-024-52259-9)
-
-### Lifelong Learning and Adaptation of SNNs
-
-- A survey and perspective on neuromorphic continual learning systems [\[paper\]](https://doi.org/10.3389/fnins.2023.1149410)
-- Compressed Latent Replays for Lightweight Continual Learning on Spiking Neural Networks [\[paper\]](https://doi.org/10.1109/isvlsi61997.2024.00052)
-- Exploiting Label Skewness for Spiking Neural Networks in Federated Learning [\[paper\]](https://doi.org/10.24963/ijcai.2025/767)
-
-### Trustworthiness of SNN-Based Edge Systems
-
-- Sneaky Spikes: Uncovering Stealthy Backdoor Attacks in Spiking Neural Networks with Neuromorphic Data [\[paper\]](https://doi.org/10.14722/ndss.2024.24334)
-- Time Is All It Takes: Spike-Retiming Attacks on Event-Driven Spiking Neural Networks [\[paper\]](https://iclr.cc/virtual/2026/poster/10008650)
-- Are Neuromorphic Architectures Inherently Privacy-preserving? An Exploratory Study [\[paper\]](https://doi.org/10.56553/popets-2025-0060)
-- On the Privacy Risks of Spiking Neural Networks: A Membership Inference Analysis [\[paper\]](https://proceedings.mlr.press/v286/guan25a.html)
-
-### End-to-End Benchmarking of SNN-Based Edge Systems
-
-- Are SNNs Truly Energy-efficient? — A Hardware Perspective [\[paper\]](https://doi.org/10.1109/icassp48485.2024.10448269)
-- The neurobench framework for benchmarking neuromorphic computing algorithms and systems [\[paper\]](https://doi.org/10.1038/s41467-025-56739-4)
