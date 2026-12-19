@@ -14,7 +14,7 @@
   - [Efficient Inference and Model Optimization](#efficient-inference-and-model-optimization)
   - [Hardware Deployment and System Optimization](#hardware-deployment-and-system-optimization)
   - [On-Device and Collaborative Learning](#on-device-and-collaborative-learning)
-- [Security and Privacy in Spiking Neural Network Systems](#security-and-privacy-in-spiking-neural-network-systems)
+- [Security and Privacy in SNN-Based Edge Systems](#security-and-privacy-in-snn-based-edge-systems)
   - [Adversarial Attacks and Robustness](#adversarial-attacks-and-robustness)
   - [Model and Hardware Security](#model-and-hardware-security)
   - [Privacy-Preserving Learning and Inference](#privacy-preserving-learning-and-inference)
@@ -26,7 +26,6 @@
 - Spike2Former: Efficient Spiking Transformer for High-performance Image Segmentation [\[paper\]](https://doi.org/10.1609/aaai.v39i2.32126) [\[code\]](https://github.com/BICLab/Spike2Former)
 - SDTrack: A Baseline for Event-based Tracking via Spiking Neural Networks [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_SDTrack_A_Baseline_for_Event-based_Tracking_via_Spiking_Neural_Networks_CVPR_2026_paper.html) [\[code\]](https://github.com/YmShan/SDTrack)
 - SpikeVideoFormer: An Efficient Spike-Driven Video Transformer with Hamming Attention and O(T) Complexity [\[paper\]](https://proceedings.mlr.press/v267/zou25b.html) [\[code\]](https://github.com/JimmyZou/SpikeVideoFormer)
-- SAFformer: Improving Spiking Transformer via Active Predictive Filtering [\[paper\]](https://doi.org/10.24963/ijcai.2026/212)
 - Lifetime estimation of events from Dynamic Vision Sensors [\[paper\]](https://doi.org/10.1109/icra.2015.7139876)
 - SpikingResformer: Bridging ResNet and Vision Transformer in Spiking Neural Networks [\[paper\]](https://doi.org/10.1109/cvpr52733.2024.00536) [\[code\]](https://github.com/xyshi2000/SpikingResformer)
 - QKFormer: Hierarchical Spiking Transformer using Q-K Attention [\[paper\]](https://doi.org/10.52202/079017-0416) [\[code\]](https://github.com/zhouchenlin2096/QKFormer)
@@ -37,12 +36,10 @@
 - Deep Directly-Trained Spiking Neural Networks for Object Detection [\[paper\]](https://doi.org/10.1109/iccv51070.2023.00603) [\[code\]](https://github.com/BICLab/EMS-YOLO)
 - Integer-Valued Training and Spike-driven Inference Spiking Neural Network for High-performance and Energy-efficient Object Detection [\[paper\]](https://doi.org/10.1007/978-3-031-73411-3_15) [\[code\]](https://github.com/BICLab/SpikeYOLO)
 - Multi-scale full spike pattern for semantic segmentation [\[paper\]](https://doi.org/10.1016/j.neunet.2024.106330)
-- Spikformer: When Spiking Neural Network Meets Transformer [\[paper\]](https://iclr.cc/virtual/2023/poster/12139) [\[code\]](https://github.com/ZK-Zhou/spikformer)
 - Scaling Spike-Driven Transformer With Efficient Spike Firing Approximation Training [\[paper\]](https://doi.org/10.1109/tpami.2025.3530246)
 - PSSD-Transformer: Powerful Sparse Spike-Driven Transformer for Image Semantic Segmentation [\[paper\]](https://doi.org/10.1145/3664647.3680870)
 - ReSpike: residual frames-based hybrid spiking neural networks for efficient action recognition [\[paper\]](https://doi.org/10.1088/2634-4386/adb070)
 - SFOD: Spiking Fusion Object Detector [\[paper\]](https://doi.org/10.1109/cvpr52733.2024.01627) [\[code\]](https://github.com/yimeng-fan/SFOD)
-- EAS-SNN: End-to-End Adaptive Sampling and Representation for Event-based Detection with Recurrent Spiking Neural Networks [\[paper\]](https://doi.org/10.1007/978-3-031-73027-6_18)
 - CREST: An Efficient Conjointly-trained Spike-driven Framework for Event-based Object Detection Exploiting Spatiotemporal Dynamics [\[paper\]](https://doi.org/10.1609/aaai.v39i6.32649) [\[code\]](https://github.com/shen-aoyu/CREST)
 - Spike-driven Discrete Aggregation for Event-based Object Detection [\[paper\]](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Spike-driven_Discrete_Aggregation_for_Event-based_Object_Detection_CVPR_2026_paper.html)
 - Bio-Vision-Inspired Spiking Neural Networks for Object Detection with Event Cameras [\[paper\]](https://proceedings.mlr.press/v306/ma26x.html)
@@ -58,12 +55,10 @@
 ### Acoustic Sensing
 
 - Global-Local Convolution with Spiking Neural Networks for Energy-efficient Keyword Spotting [\[paper\]](https://doi.org/10.21437/interspeech.2024-642)
-- ED-sKWS: Early-Decision Spiking Neural Networks for Rapid, and Energy-Efficient Keyword Spotting [\[paper\]](https://doi.org/10.21437/interspeech.2024-1609)
 - SIDC-KWS: Efficient Spiking Inception-Dilated Conformer with Self-Attention for Keyword Spotting [\[paper\]](https://doi.org/10.21437/interspeech.2025-1607)
 - SpikCommander: A High-performance Spiking Transformer with Multi-view Learning for Efficient Speech Command Recognition [\[paper\]](https://doi.org/10.1609/aaai.v40i3.37194)
 - Learning Delays in Spiking Neural Networks using Dilated Convolutions with Learnable Spacings [\[paper\]](https://iclr.cc/virtual/2024/poster/19447) [\[code\]](https://github.com/Thvnvtos/SNN-delays)
 - Advancing spatio-temporal processing through adaptation in spiking neural networks [\[paper\]](https://doi.org/10.1038/s41467-025-60878-z)
-- The Heidelberg Spiking Data Sets for the Systematic Evaluation of Spiking Neural Networks [\[paper\]](https://doi.org/10.1109/tnnls.2020.3044364)
 - Complex Dynamic Neurons Improved Spiking Transformer Network for Efficient Automatic Speech Recognition [\[paper\]](https://doi.org/10.1609/aaai.v37i1.25081)
 - IML-Spikeformer: Input-Aware Multilevel Spiking Transformer for Speech Processing [\[paper\]](https://doi.org/10.1109/tnnls.2025.3615971)
 - SATRN: Spiking Audio Tagging Robust Network [\[paper\]](https://doi.org/10.3390/electronics14040761)
@@ -108,7 +103,6 @@
 - Radar-Based Hand Gesture Recognition Using Spiking Neural Networks [\[paper\]](https://doi.org/10.3390/electronics10121405)
 - Improving the Accuracy of Spiking Neural Networks for Radar Gesture Recognition Through Preprocessing [\[paper\]](https://doi.org/10.1109/tnnls.2021.3109958)
 - On the Use of Spiking Neural Networks for Ultralow-Power Radar Gesture Recognition [\[paper\]](https://doi.org/10.1109/lmwc.2021.3125959)
-- Frequency Matching in Spiking Neural Networks for mmWave Sensing [\[paper\]](https://proceedings.mlr.press/v306/liao26e.html) [\[code\]](https://github.com/yudi-mars/Soul)
 - Power-efficient gesture sensing for edge devices: mimicking fourier transforms with spiking neural networks [\[paper\]](https://doi.org/10.1007/s10489-022-04258-w)
 - RT-SCNNs: real-time spiking convolutional neural networks for a novel hand gesture recognition using time-domain mm-wave radar data [\[paper\]](https://doi.org/10.1017/s1759078723001575)
 - An Efficient Radar-Based Gesture Recognition Method Using Enhanced GMM and Hybrid SNN [\[paper\]](https://doi.org/10.1109/jsen.2025.3543875)
@@ -123,7 +117,6 @@
 - Sparse Spike Encoding of Channel Responses for Energy Efficient Human Activity Recognition [\[paper\]](https://doi.org/10.1109/icc59461.2026.11587852)
 - Spiking-Based UAV RF Identification [\[paper\]](https://doi.org/10.1109/lsens.2026.3725657)
 - A Spiking Few-Shot Learning Framework for Drone RF Signal Recognition [\[paper\]](https://doi.org/10.1109/tvt.2026.3696747)
-- An Event-Based Time-Incremented SNN Architecture Supporting Energy-Efficient Device Classification [\[paper\]](https://doi.org/10.3390/electronics14183712)
 
 ### Physiological Sensing
 
@@ -138,7 +131,7 @@
 - A lightweight spiking neural network for EEG-based motor imagery classification [\[paper\]](https://doi.org/10.1016/j.neunet.2025.107741)
 - Physiology-Guided Spiking Neural Networks for EEG Motor-Imagery Recognition [\[paper\]](https://doi.org/10.3390/s26227259)
 - A Scalable, Causal, and Energy Efficient Framework for Neural Decoding with Spiking Neural Networks [\[paper\]](https://doi.org/10.52202/085713-1661)
-- Pretraining with Re-parametrized Self-Attention: Unlocking Generalizationin SNN-Based Neural Decoding Across Time, Brains, and Tasks [\[paper\]](https://iclr.cc/virtual/2026/poster/10008768)
+- Pretraining with Re-parametrized Self-Attention: Unlocking Generalization in SNN-Based Neural Decoding Across Time, Brains, and Tasks [\[paper\]](https://iclr.cc/virtual/2026/poster/10008768)
 - An asynchronous wireless network for capturing event-driven data from large populations of autonomous sensors [\[paper\]](https://doi.org/10.1038/s41928-024-01134-y)
 - A neuromorphic approach to early arrhythmia detection [\[paper\]](https://doi.org/10.1038/s41598-025-23248-9)
 - QCSNN: A Memory-Efficient Spiking Neural Network for On-Device ECG-Based Arrhythmia Detection [\[paper\]](https://doi.org/10.1109/coins65080.2025.11125744)
@@ -221,7 +214,6 @@
 - Shrinking Your TimeStep: Towards Low-Latency Neuromorphic Object Recognition with Spiking Neural Networks [\[paper\]](https://doi.org/10.1609/aaai.v38i10.29066)
 - A Closer Look at Knowledge Distillation in Spiking Neural Network Training [\[paper\]](https://doi.org/10.1609/aaai.v40i3.37175)
 - Efficient ANN-Guided Distillation: Aligning Rate-based Features of Spiking Neural Networks through Hybrid Block-wise Replacement [\[paper\]](https://doi.org/10.1109/cvpr52734.2025.00937)
-- Constructing Deep Spiking Neural Networks From Artificial Neural Networks With Knowledge Distillation [\[paper\]](https://doi.org/10.1109/cvpr52729.2023.00762)
 - Resolving the Timestep Scaling Paradox in Spiking Neural Networks with a Timestep-Scalable Neuron Model [\[paper\]](https://proceedings.mlr.press/v306/ye26k.html)
 - Optimal ANN-SNN Conversion for High-accuracy and Ultra-low-latency Spiking Neural Networks [\[paper\]](https://iclr.cc/virtual/2022/poster/5899) [\[code\]](https://github.com/putshua/ANN_SNN_QCFS)
 - Converting High-Performance and Low-Latency SNNs Through Explicit Modeling of Residual Error in ANNs [\[paper\]](https://doi.org/10.1109/tnnls.2025.3567567)
@@ -254,7 +246,7 @@
 - Loihi: A Neuromorphic Manycore Processor with On-Chip Learning [\[paper\]](https://doi.org/10.1109/mm.2018.112130359)
 - Darwin3: a large-scale neuromorphic chip with a novel ISA and on-chip learning [\[paper\]](https://doi.org/10.1093/nsr/nwae102)
 - Towards artificial general intelligence with hybrid Tianjic chip architecture [\[paper\]](https://doi.org/10.1038/s41586-019-1424-8)
-- A multisynaptic spiking neuron for simultaneously encoding spatiotemporal dynamics [\[paper\]](https://doi.org/10.1038/s41467-025-62251-6)
+- Neuromorphic computing chip with spatiotemporal elasticity for multi-intelligent-tasking robots [\[paper\]](https://doi.org/10.1126/scirobotics.abk2948)
 - DYNAP-SE2: a scalable multi-core dynamic neuromorphic asynchronous spiking neural network processor [\[paper\]](https://doi.org/10.1088/2634-4386/ad1cd7)
 - The BrainScaleS-2 Accelerated Neuromorphic System With Hybrid Plasticity [\[paper\]](https://doi.org/10.3389/fnins.2022.795876)
 - MorphIC: A 65-nm 738k-Synapse/mm² Quad-Core Binary-Weight Digital Neuromorphic Processor With Stochastic Spike-Driven Online Learning [\[paper\]](https://doi.org/10.1109/tbcas.2019.2928793)
@@ -337,7 +329,6 @@
 - Spatiotemporal Decoupled Learning for Spiking Neural Networks [\[paper\]](https://doi.org/10.1109/tnnls.2026.3671461)
 - Event-based backpropagation can compute exact gradients for spiking neural networks [\[paper\]](https://doi.org/10.1038/s41598-021-91786-z)
 - SparseProp: Efficient Event-Based Simulation and Training of Sparse Recurrent Spiking Neural Networks [\[paper\]](https://doi.org/10.52202/075280-0161)
-- Online Spatio-Temporal Learning in Deep Neural Networks [\[paper\]](https://doi.org/10.1109/tnnls.2022.3153985)
 - Online Training Through Time for Spiking Neural Networks [\[paper\]](https://doi.org/10.52202/068431-1506) [\[code\]](https://github.com/pkuxmq/OTTT-SNN)
 - Accurate online training of dynamical spiking neural networks through Forward Propagation Through Time [\[paper\]](https://doi.org/10.1038/s42256-023-00650-4)
 - Model-agnostic linear-memory online learning in spiking neural networks [\[paper\]](https://doi.org/10.1038/s41467-026-68453-w) [\[code\]](https://github.com/chaobrain/braintrace-snn-experiments)
@@ -393,7 +384,7 @@
 - Federated training of spiking neural networks on edge hardware for audio processing [\[paper\]](https://doi.org/10.3389/fnins.2026.1827009)
 - A highly energy-efficient multi-core neuromorphic architecture for training deep spiking neural networks [\[paper\]](https://doi.org/10.1038/s41467-026-70586-x)
 
-## Security and Privacy in Spiking Neural Network Systems
+## Security and Privacy in SNN-Based Edge Systems
 
 ### Adversarial Attacks and Robustness
 
@@ -448,4 +439,3 @@
 - A Homomorphic Encryption Framework for Privacy-Preserving Spiking Neural Networks [\[paper\]](https://doi.org/10.3390/info14100537)
 - SpyKing—Privacy-preserving framework for Spiking Neural Networks [\[paper\]](https://doi.org/10.3389/fnins.2025.1551143)
 - PrivSpike: A Privacy-Preserving Inference Framework for Deep Spiking Neural Networks Using Homomorphic Encryption [\[paper\]](https://doi.org/10.1007/978-3-032-32575-4_7)
-
