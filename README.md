@@ -1,5 +1,16 @@
 # Edge Intelligence with Spiking Neural Networks: A Survey
 
+If you find this survey useful for your research, please cite the following paper:
+
+```
+@article{deng2026edge,
+      title={Edge Intelligence with Spiking Neural Networks: A Survey}, 
+      author={Shuiguang Deng and Di Yu and Yuxuan Hou and Linshan Jiang and Xiaofan Zhao and Xin Du and Changze Lv and Bin Cao and Jing Fan},
+      journal={arXiv preprint arXiv:2507.14069},
+      year={2026}
+}
+```
+
 ## Contents
 
 - [Spiking Neural Networks for Sensing Applications](#spiking-neural-networks-for-sensing-applications)
